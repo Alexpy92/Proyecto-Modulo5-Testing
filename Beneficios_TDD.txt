@@ -1,0 +1,5 @@
+## Asegura código limpio y mantenible
+Al tener que escribir el Test  me ayuda a definir mejor de que forma escribir el código ayudándome a no escribir código innecesario y me ayuda a pensar en el resultado esperado.
+
+## Detecta errores antes en el proceso
+Lo bueno de este proceso es que en vez de programar toda la api y vas probando cada pieza uno a uno desde el primer momento encontrando errores antes de empezar con todo el proyecto.
